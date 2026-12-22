@@ -6,7 +6,7 @@ id = "workout-tracker"
 name = "Workout Tracker"
 description.en = "A workout tracking web application for personal use (or family, friends) geared towards running and other GPX-based activities"
 
-version = "3.0.1~ynh1"
+version = "3.0.3~ynh1"
 
 maintainers = ["Thovi98"]
 
@@ -41,11 +41,11 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/jovandeginste/workout-tracker/releases/download/v3.0.1/workout-tracker-v3.0.1-linux-amd64.tar.gz"
-    amd64.sha256 = "8d04b1c3d4e6d0aa75cd10f52fdbc14d406670a825d6750c9a522758dd8517f7"
+    amd64.url = "https://github.com/jovandeginste/workout-tracker/releases/download/v3.0.3/workout-tracker-v3.0.3-linux-amd64.tar.gz"
+    amd64.sha256 = "b633e06714038742735c0ae72824d130d0dec2706c7c5637f146577898f38a88"
     
-    arm64.url = "https://github.com/jovandeginste/workout-tracker/releases/download/v3.0.1/workout-tracker-v3.0.1-linux-arm64.tar.gz"
-    arm64.sha256 = "050a08449c7694a4b030e1a944b7848b38f9d0bc33f115849ec9d15c711de50b"
+    arm64.url = "https://github.com/jovandeginste/workout-tracker/releases/download/v3.0.3/workout-tracker-v3.0.3-linux-arm64.tar.gz"
+    arm64.sha256 = "c7119a533dbf71b806e7a1924a768dcb07f5713ee5bec7f79d22a055c7f651d8"
     
     in_subdir = false
 
